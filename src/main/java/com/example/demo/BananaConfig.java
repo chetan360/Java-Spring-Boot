@@ -6,7 +6,7 @@ import org.springframework.context.annotation.Scope;
 
 @Configuration
 public class BananaConfig {
-    // factory method
+    // factory methods
     @Bean
     @Scope("prototype")
     Banana getBanana() {

@@ -8,6 +8,7 @@ import org.springframework.stereotype.Component;
 // Stereotype Annotation
 @Component
 public class Apple {
+    //after creating
     @PostConstruct
     public void creatingApple() {
         System.out.println("Creating Apple");
@@ -17,6 +18,7 @@ public class Apple {
         System.out.println("I am Eating an Apple");
     }
 
+    //before destroy
     @PreDestroy
     public void appleDestroid() {
         System.out.println("Apple Destroid..");

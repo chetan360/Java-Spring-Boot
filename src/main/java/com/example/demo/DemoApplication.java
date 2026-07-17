@@ -28,7 +28,7 @@ public class DemoApplication implements CommandLineRunner {
 //		System.out.println("apple1: " + apple1.hashCode());
 //		apple2.eatApple();
 //		System.out.println("apple1: " + apple2.hashCode());
-//		// using configuration(factory method)
+//		// using configuration (factory methods)
 //		banana1.eatBanana();
 //		System.out.println("banana1: " + banana1.hashCode());
 //		banana2.eatBanana();
